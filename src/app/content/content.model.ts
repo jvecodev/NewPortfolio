@@ -87,7 +87,7 @@ export interface SiteContent {
   };
   projects: {
     title: string;
-    links: { repo: string; frontend: string; backend: string ; hugginface: string };
+    links: { repo: string; frontend: string; backend: string ; huggingface: string };
     status: { wip: string; study: string ; v1: string };
     team: string;
     roleLabel: string;

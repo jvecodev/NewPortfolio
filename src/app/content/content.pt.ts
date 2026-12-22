@@ -133,7 +133,7 @@ export const CONTENT_PT: SiteContent = {
   },
   projects: {
     title: 'Projetos',
-    links: { repo: 'Repositório', frontend: 'Front-end', backend: 'Back-end', hugginface: 'Hugging Face' },
+    links: { repo: 'Repositório', frontend: 'Front-end', backend: 'Back-end', huggingface: 'Hugging Face' },
     status: { wip: 'Em desenvolvimento', study: 'Estudos', v1: 'Versão 1.0' },
     team: 'Em equipe · GANJJ',
     roleLabel: 'Minha atuação',
