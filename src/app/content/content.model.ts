@@ -88,7 +88,7 @@ export interface SiteContent {
   projects: {
     title: string;
     links: { repo: string; frontend: string; backend: string };
-    status: { wip: string; study: string };
+    status: { wip: string; study: string ; v1: string };
     team: string;
     roleLabel: string;
     /** Optional "my role" line, keyed by project id. */

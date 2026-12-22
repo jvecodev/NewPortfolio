@@ -35,7 +35,7 @@ export const IBM_COURSES: readonly string[] = [
   'RAG and Agentic AI Capstone Project',
 ];
 
-export type ProjectStatus = 'wip' | 'study';
+export type ProjectStatus = 'wip' | 'study' | 'v1';
 export type ProjectLinkKind = 'repo' | 'frontend' | 'backend';
 
 export interface ProjectMeta {
@@ -55,7 +55,7 @@ export const PROJECTS: readonly ProjectMeta[] = [
     name: 'Brazilian GLiNER',
     links: [{ kind: 'repo', url: 'https://github.com/jvecodev/brazilian-gliner' }],
     tech: ['Python', 'GLiNER', 'NER'],
-    status: 'wip',
+    status: 'v1',
   },
   {
     id: 'urban-soccer',
