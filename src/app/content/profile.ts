@@ -36,7 +36,7 @@ export const IBM_COURSES: readonly string[] = [
 ];
 
 export type ProjectStatus = 'wip' | 'study' | 'v1';
-export type ProjectLinkKind = 'repo' | 'frontend' | 'backend';
+export type ProjectLinkKind = 'repo' | 'frontend' | 'backend' | 'hugginface';
 
 export interface ProjectMeta {
   id: string;
@@ -53,7 +53,8 @@ export const PROJECTS: readonly ProjectMeta[] = [
   {
     id: 'brazilian-gliner',
     name: 'Brazilian GLiNER',
-    links: [{ kind: 'repo', url: 'https://github.com/jvecodev/brazilian-gliner' }],
+    links: [{ kind: 'repo', url: 'https://github.com/jvecodev/brazilian-gliner' },
+       { kind: 'hugginface', url: 'https://huggingface.co/JoaoVCO/brgliner-pii-v1' }],
     tech: ['Python', 'GLiNER', 'NER'],
     status: 'v1',
   },
